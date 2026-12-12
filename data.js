@@ -147,6 +147,1073 @@ window.ZOO_DATA = [
     ]
   },
   {
+    "id": "p03",
+    "code": "Prac 03",
+    "shortTitle": "Histology 01",
+    "title": "Histology 01: Epithelial & Digestive Tissues",
+    "date": "2023",
+    "lecturer": "Department of Zoology",
+    "objectives": [
+      "Study covering epithelia, glandular epithelia, and histological layers of the digestive system (rat vs. toad)."
+    ],
+    "outcomes": [
+      "Identify simple and compound covering/glandular epithelia and compare T.S. of stomach, intestine, pancreas, and liver."
+    ],
+    "concepts": [
+      {
+        "title": "4 Layers of the Alimentary Canal",
+        "bullets": [
+          "1. Mucosa (innermost): Epithelium layer (columnar with microvilli/brush border) + Lamina propria (reticular/areolar tissue, blood/lymph vessels) + Muscularis mucosae (smooth muscle for local folding).",
+          "2. Submucosa: Collagen and elastin fibers, blood/lymph vessels, nerves, and Meissner's plexus.",
+          "3. Muscularis Externa: Inner circular + outer longitudinal smooth muscle; Auerbach's plexus lies between them (coordinates peristalsis & gland secretion).",
+          "4. Serosa (outermost): Areolar + adipose tissue lined by simple squamous epithelium (mesothelium)."
+        ]
+      },
+      {
+        "title": "Rat vs. Toad Stomach & Intestine",
+        "bullets": [
+          "Stomach: Rat has 4 layers (prominent submucosa, thick lamina propria, rugae folds & gastric pits, prominent lumen). Toad has 5 layers (includes subserosa, broad circular muscle, thin longitudinal muscle, long mucosal folds reducing lumen, rugae absent, thin submucosa).",
+          "Intestine: Rat has less-branched villi, prominent lumen, Crypts of Lieberkühn in mucosa, Brunner's glands in submucosa. Toad has highly branched villi, narrow lumen, broad circular + thin longitudinal muscle."
+        ]
+      }
+    ],
+    "specimens": [
+      {
+        "id": "p03_simple_squamous",
+        "name": "Simple Squamous Epithelium",
+        "commonName": "Simple Covering Epithelium",
+        "taxonomy": {
+          "Category": "Covering Epithelium",
+          "Type": "Simple"
+        },
+        "habitat": "Lining of lung alveoli, kidney, blood vessels, heart, and mouth",
+        "modeOfLife": "Diffusion and filtration",
+        "morphology": [
+          "Single layer of thin, flattened cells."
+        ],
+        "sif": [
+          "Thin flattened scale-like cells with flattened nuclei",
+          "Adapted for rapid diffusion and filtration"
+        ],
+        "images": [
+          {
+            "file": "p03_s05_01.jpg",
+            "caption": "Simple squamous epithelium diagram"
+          },
+          {
+            "file": "p03_s07_01.jpg",
+            "caption": "Simple squamous epithelium micrograph"
+          }
+        ]
+      },
+      {
+        "id": "p03_simple_cuboidal",
+        "name": "Simple Cuboidal Epithelium",
+        "commonName": "Simple Covering Epithelium",
+        "taxonomy": {
+          "Category": "Covering Epithelium",
+          "Type": "Simple"
+        },
+        "habitat": "Glands, lining of kidney tubules, germinal epithelium of ovaries and testis",
+        "modeOfLife": "Secretion and absorption",
+        "morphology": [
+          "Square/cuboidal cells with a spherical central nucleus."
+        ],
+        "sif": [
+          "Cube-shaped cells with centrally placed round nucleus"
+        ],
+        "images": [
+          {
+            "file": "p03_s06_01.jpg",
+            "caption": "Simple cuboidal epithelium micrograph"
+          }
+        ]
+      },
+      {
+        "id": "p03_simple_columnar",
+        "name": "Simple Columnar Epithelium",
+        "commonName": "Simple Covering Epithelium",
+        "taxonomy": {
+          "Category": "Covering Epithelium",
+          "Type": "Simple"
+        },
+        "habitat": "Lines most of the alimentary canal",
+        "modeOfLife": "Absorption and secretion",
+        "morphology": [
+          "Elongated columnar cells with oval/elongated nuclei near the base; contains microvilli and goblet cells."
+        ],
+        "sif": [
+          "Tall column-shaped cells with basal oval nuclei",
+          "Presence of goblet cells and microvilli"
+        ],
+        "images": [
+          {
+            "file": "p03_s08_01.jpg",
+            "caption": "Simple columnar epithelium diagram"
+          },
+          {
+            "file": "p03_s09_01.jpg",
+            "caption": "Simple columnar epithelium micrograph 1"
+          },
+          {
+            "file": "p03_s09_02.jpg",
+            "caption": "Simple columnar epithelium micrograph 2"
+          }
+        ]
+      },
+      {
+        "id": "p03_pseudostratified",
+        "name": "Pseudostratified Columnar Epithelium",
+        "commonName": "Simple Covering Epithelium",
+        "taxonomy": {
+          "Category": "Covering Epithelium",
+          "Type": "Simple (Appears Layered)"
+        },
+        "habitat": "Larger excretory ducts and major airways",
+        "modeOfLife": "Protection and secretion",
+        "morphology": [
+          "Single layer of cells attached to basement membrane, but nuclei sit at different levels giving a false multi-layered appearance."
+        ],
+        "sif": [
+          "Nuclei at staggered heights despite being a single cell layer"
+        ],
+        "images": [
+          {
+            "file": "p03_s10_01.jpg",
+            "caption": "Pseudostratified epithelium diagram"
+          },
+          {
+            "file": "p03_s11_01.jpg",
+            "caption": "Pseudostratified columnar epithelium micrograph"
+          }
+        ]
+      },
+      {
+        "id": "p03_stratified_squamous",
+        "name": "Stratified Squamous Epithelium",
+        "commonName": "Compound Covering Epithelium",
+        "taxonomy": {
+          "Category": "Covering Epithelium",
+          "Type": "Compound"
+        },
+        "habitat": "Surfaces subject to mechanical abrasion (skin, oesophagus, oral cavity)",
+        "modeOfLife": "Protection against abrasion",
+        "morphology": [
+          "Multiple cell layers; surface cells are flattened squamous."
+        ],
+        "sif": [
+          "Multi-layered epithelium with flattened superficial cells"
+        ],
+        "images": [
+          {
+            "file": "p03_s12_01.jpg",
+            "caption": "Stratified squamous epithelium diagram"
+          },
+          {
+            "file": "p03_s12_02.jpg",
+            "caption": "Stratified squamous epithelium micrograph"
+          }
+        ]
+      },
+      {
+        "id": "p03_simple_alveolar",
+        "name": "Simple Alveolar Gland",
+        "commonName": "Poison Glands of Frog Skin",
+        "taxonomy": {
+          "Category": "Glandular Epithelium",
+          "Type": "Simple Alveolar"
+        },
+        "habitat": "Frog skin (poison glands)",
+        "modeOfLife": "Secretion via unbranched duct",
+        "morphology": [
+          "Unbranched duct with sac-like/alveolar lumen lined by secretory cells."
+        ],
+        "sif": [
+          "Unbranched duct + flask/alveolar secretory lumen (frog skin poison gland)"
+        ],
+        "images": [
+          {
+            "file": "p03_s14_01.jpg",
+            "caption": "Poison glands of frog skin micrograph 1"
+          },
+          {
+            "file": "p03_s14_02.jpg",
+            "caption": "Poison glands of frog skin micrograph 2"
+          }
+        ]
+      },
+      {
+        "id": "p03_simple_tubular",
+        "name": "Simple Tubular Gland",
+        "commonName": "Crypts of Lieberkühn",
+        "taxonomy": {
+          "Category": "Glandular Epithelium",
+          "Type": "Simple Tubular"
+        },
+        "habitat": "Intestinal mucosa (Crypts of Lieberkühn)",
+        "modeOfLife": "Secretion",
+        "morphology": [
+          "Unbranched duct with a single straight tubular lumen."
+        ],
+        "sif": [
+          "Straight unbranched tubular lumen in intestinal mucosa"
+        ],
+        "images": [
+          {
+            "file": "p03_s16_01.jpg",
+            "caption": "Crypts of Lieberkühn micrograph 1"
+          },
+          {
+            "file": "p03_s16_02.jpg",
+            "caption": "Crypts of Lieberkühn micrograph 2"
+          }
+        ]
+      },
+      {
+        "id": "p03_compound_alveolar",
+        "name": "Compound Alveolar (Acinar) Structure",
+        "commonName": "Alveoli of Lungs",
+        "taxonomy": {
+          "Category": "Glandular Epithelium",
+          "Type": "Compound Alveolar"
+        },
+        "habitat": "Alveoli of lungs / compound exocrine glands",
+        "modeOfLife": "Specialized secretion / gas exchange",
+        "morphology": [
+          "Branched duct system with alveolar/sac-like secretory portions."
+        ],
+        "sif": [
+          "Branched duct + alveolar sac-like units"
+        ],
+        "images": [
+          {
+            "file": "p03_s18_01.jpg",
+            "caption": "Alveoli of lungs micrograph"
+          }
+        ]
+      },
+      {
+        "id": "p03_compound_tubular",
+        "name": "Compound Tubular Gland",
+        "commonName": "Brunner's Gland of Duodenum",
+        "taxonomy": {
+          "Category": "Glandular Epithelium",
+          "Type": "Compound Tubular"
+        },
+        "habitat": "Submucosa of duodenum",
+        "modeOfLife": "Alkaline mucus secretion",
+        "morphology": [
+          "Branched duct with tubular lumen lined by columnar epithelium."
+        ],
+        "sif": [
+          "Branched tubular glands located in duodenal submucosa"
+        ],
+        "images": [
+          {
+            "file": "p03_s20_01.jpg",
+            "caption": "Brunner's gland diagram"
+          },
+          {
+            "file": "p03_s20_02.jpg",
+            "caption": "Brunner's gland micrograph"
+          }
+        ]
+      },
+      {
+        "id": "p03_stomach_rat_toad",
+        "name": "T.S. of Stomach (Rat vs. Toad)",
+        "commonName": "Digestive Histology",
+        "taxonomy": {
+          "System": "Digestive System",
+          "Organ": "Stomach"
+        },
+        "habitat": "Mammalian (rat) vs. Amphibian (toad) GI tract",
+        "modeOfLife": "Digestion & peristalsis",
+        "morphology": [
+          "Rat: 4 layers (serosa, muscularis externa, prominent submucosa, mucosa with thick lamina propria, rugae & gastric pits).",
+          "Toad: 5 layers (includes subserosa), broad circular & thin longitudinal muscle, long mucosal folds reducing lumen, rugae absent."
+        ],
+        "sif": [
+          "Rat stomach: 4 layers + rugae + gastric pits",
+          "Toad stomach: 5 layers (subserosa) + broad circular muscle + no rugae"
+        ],
+        "images": [
+          {
+            "file": "p03_s26_01.jpg",
+            "caption": "T.S. of stomach of rat (medium power)"
+          },
+          {
+            "file": "p03_s28_01.jpg",
+            "caption": "T.S. of stomach of toad (medium power)"
+          }
+        ]
+      },
+      {
+        "id": "p03_intestine_rat_toad",
+        "name": "T.S. of Intestine (Rat vs. Toad)",
+        "commonName": "Digestive Histology",
+        "taxonomy": {
+          "System": "Digestive System",
+          "Organ": "Intestine"
+        },
+        "habitat": "Mammalian (rat) vs. Amphibian (toad) GI tract",
+        "modeOfLife": "Nutrient absorption",
+        "morphology": [
+          "Rat: 4 layers, less-branched villi, Crypts of Lieberkühn in mucosa, Brunner's glands in submucosa, prominent lumen.",
+          "Toad: 4 layers, highly branched villi, narrow lumen, broad circular & thin longitudinal muscle."
+        ],
+        "sif": [
+          "Rat intestine: prominent lumen + Crypts of Lieberkühn + Brunner's glands",
+          "Toad intestine: highly branched villi + narrow lumen"
+        ],
+        "images": [
+          {
+            "file": "p03_s30_01.jpg",
+            "caption": "T.S. of intestine of rat (low power)"
+          },
+          {
+            "file": "p03_s32_01.jpg",
+            "caption": "T.S. of intestine of toad (low power)"
+          }
+        ]
+      },
+      {
+        "id": "p03_pancreas_rat",
+        "name": "T.S. of Pancreas of Rat",
+        "commonName": "Exocrine & Endocrine Gland",
+        "taxonomy": {
+          "System": "Digestive & Endocrine",
+          "Organ": "Pancreas"
+        },
+        "habitat": "Abdominal cavity of rat",
+        "modeOfLife": "Dual exocrine (digestive enzymes) & endocrine (hormones)",
+        "morphology": [
+          "Exocrine portion: closely packed secretory lobules (acini) with intralobular & intercalated ducts.",
+          "Endocrine portion: pale-staining Islets of Langerhans (alpha & beta cells) scattered among acini."
+        ],
+        "sif": [
+          "Darkly stained exocrine acini surrounding lighter Islets of Langerhans"
+        ],
+        "images": [
+          {
+            "file": "p03_s34_01.jpg",
+            "caption": "T.S. of pancreas of rat (medium power)"
+          },
+          {
+            "file": "p03_s35_01.jpg",
+            "caption": "T.S. of pancreas of rat (high power)"
+          }
+        ]
+      },
+      {
+        "id": "p03_liver_rat",
+        "name": "T.S. of Liver of Rat",
+        "commonName": "Hepatic Lobules",
+        "taxonomy": {
+          "System": "Digestive System",
+          "Organ": "Liver"
+        },
+        "habitat": "Largest visceral organ",
+        "modeOfLife": "Bile production, metabolism, sugar oxidation, detoxification",
+        "morphology": [
+          "Polygonal/hexagonal hepatic lobules formed by single-cell cords of hepatocytes.",
+          "Central vein in the center; Portal triad/area at corners (hepatic portal vein, hepatic artery, bile duct)."
+        ],
+        "sif": [
+          "Hexagonal lobules with central vein + corner portal triad (portal vein, hepatic artery, bile duct)"
+        ],
+        "images": [
+          {
+            "file": "p03_s37_01.jpg",
+            "caption": "T.S. of liver of rat (medium power)"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "p04",
+    "code": "Prac 04",
+    "shortTitle": "Histology 02",
+    "title": "Histology 02: Connective, Muscular & Nervous Tissues",
+    "date": "24 & 31/05/2022",
+    "lecturer": "Department of Zoology",
+    "objectives": [
+      "Study connective tissues (areolar, adipose, hyaline cartilage, blood), muscular tissues (smooth, skeletal, cardiac), and nervous tissues (CNS, PNS)."
+    ],
+    "outcomes": [
+      "Distinguish connective, muscular, and nervous tissue components and relate morphology to function."
+    ],
+    "concepts": [
+      {
+        "title": "Blood Composition & Neuroglia Summary",
+        "bullets": [
+          "Blood: 55% plasma (91.5% water, 8.5% solutes including 7% proteins) + 45% formed elements (RBCs, WBCs, platelets).",
+          "CNS Neuroglia: Astrocytes (support, blood-brain barrier, interstitial fluid regulation, scar tissue), Oligodendrocytes, Microglia, Ependymal cells.",
+          "PNS Neuroglia: Schwann cells (neurolemmocytes) and Satellite cells. PNS = 12 pairs cranial nerves + 31 pairs spinal nerves."
+        ]
+      }
+    ],
+    "specimens": [
+      {
+        "id": "p04_areolar",
+        "name": "Areolar (Loose) Connective Tissue",
+        "commonName": "Proper Connective Tissue",
+        "taxonomy": {
+          "Tissue": "Connective Tissue",
+          "Subtype": "Proper (Loose)"
+        },
+        "habitat": "Subcutaneous tissue of the skin (e.g., rat)",
+        "modeOfLife": "Provides strength, elasticity, and support",
+        "morphology": [
+          "Cells: fibroblasts, macrophages, adipocytes, mast cells, plasma cells.",
+          "Fibers: collagen (C), elastic (E), and reticular fibers loosely arranged in gelatinous ground substance."
+        ],
+        "sif": [
+          "Loosely woven thick collagen bundles and thin dark elastic fibers"
+        ],
+        "images": [
+          {
+            "file": "p04_s04_01.jpg",
+            "caption": "Areolar connective tissue diagram"
+          },
+          {
+            "file": "p04_s05_01.jpg",
+            "caption": "Areolar tissue micrograph (collagen C & elastic E fibers)"
+          }
+        ]
+      },
+      {
+        "id": "p04_adipose",
+        "name": "Adipose Tissue",
+        "commonName": "Proper Connective Tissue",
+        "taxonomy": {
+          "Tissue": "Connective Tissue",
+          "Subtype": "Proper (Adipose)"
+        },
+        "habitat": "Subcutaneous layer of skin (rat)",
+        "modeOfLife": "Reduces heat loss and serves as energy reserve",
+        "morphology": [
+          "Closely packed adipocytes storing fat droplets; cytoplasm and nucleus pushed to the cell periphery (signet-ring appearance)."
+        ],
+        "sif": [
+          "Large empty-looking fat vacuoles with nucleus pushed to the edge"
+        ],
+        "images": [
+          {
+            "file": "p04_s06_01.jpg",
+            "caption": "Adipose tissue diagram"
+          },
+          {
+            "file": "p04_s07_01.jpg",
+            "caption": "Adipose tissue micrograph (medium power)"
+          }
+        ]
+      },
+      {
+        "id": "p04_hyaline_cartilage",
+        "name": "Hyaline Cartilage",
+        "commonName": "Skeletal Connective Tissue",
+        "taxonomy": {
+          "Tissue": "Connective Tissue",
+          "Subtype": "Skeletal (Cartilage)"
+        },
+        "habitat": "Trachea, larynx, bronchi, nose, ends of long bones, anterior ribs",
+        "modeOfLife": "Provides movement, flexibility, and structural support",
+        "morphology": [
+          "Numerous chondrocytes in lacunae; homogeneous ground substance with fine collagen fibers."
+        ],
+        "sif": [
+          "Glassy matrix with chondrocytes inside lacunae (trachea of rat)"
+        ],
+        "images": [
+          {
+            "file": "p04_s08_01.jpg",
+            "caption": "Hyaline cartilage diagram"
+          },
+          {
+            "file": "p04_s09_01.jpg",
+            "caption": "Hyaline cartilage micrograph (trachea of rat)"
+          }
+        ]
+      },
+      {
+        "id": "p04_blood_overview",
+        "name": "Blood (RBCs, WBCs & Platelets)",
+        "commonName": "Fluid Connective Tissue",
+        "taxonomy": {
+          "Tissue": "Connective Tissue",
+          "Subtype": "Fluid (Blood)"
+        },
+        "habitat": "Circulatory system (human and toad blood)",
+        "modeOfLife": "Oxygen transport, immunity, clotting",
+        "morphology": [
+          "Fluid plasma matrix (55%) containing erythrocytes (RBCs), leucocytes (WBCs), and thrombocytes (platelets)."
+        ],
+        "sif": [
+          "Human RBCs are enucleated biconcave discs vs. nucleated oval RBCs in toad"
+        ],
+        "images": [
+          {
+            "file": "p04_s10_01.jpg",
+            "caption": "Blood smear & formed elements"
+          },
+          {
+            "file": "p04_s11_01.jpg",
+            "caption": "Blood cells comparison"
+          }
+        ]
+      },
+      {
+        "id": "p04_eosinophil",
+        "name": "Eosinophil",
+        "commonName": "Granulocyte WBC",
+        "taxonomy": {
+          "Tissue": "Blood (WBC)",
+          "Group": "Granulocyte"
+        },
+        "habitat": "Circulating blood",
+        "modeOfLife": "Phagocytoses antigen-antibody complexes; destroys parasites; increases in allergies",
+        "morphology": [
+          "Bi-lobed nucleus; coarse acidophilic (red/orange) granules containing MBP enzymes."
+        ],
+        "sif": [
+          "Bi-lobed nucleus + coarse bright acidophilic granules"
+        ],
+        "images": [
+          {
+            "file": "p04_s12_01.jpg",
+            "caption": "Eosinophil micrograph"
+          }
+        ]
+      },
+      {
+        "id": "p04_basophil",
+        "name": "Basophil",
+        "commonName": "Granulocyte WBC",
+        "taxonomy": {
+          "Tissue": "Blood (WBC)",
+          "Group": "Granulocyte"
+        },
+        "habitat": "Circulating blood",
+        "modeOfLife": "Secretes heparin, serotonin, and histamine for inflammation",
+        "morphology": [
+          "Usually bi-lobed nucleus often obscured by large deep-purple basophilic granules."
+        ],
+        "sif": [
+          "Large deep-purple granules covering the nucleus"
+        ],
+        "images": [
+          {
+            "file": "p04_s13_01.jpg",
+            "caption": "Basophil micrograph"
+          }
+        ]
+      },
+      {
+        "id": "p04_neutrophil",
+        "name": "Neutrophil",
+        "commonName": "Granulocyte WBC",
+        "taxonomy": {
+          "Tissue": "Blood (WBC)",
+          "Group": "Granulocyte"
+        },
+        "habitat": "Circulating blood (short lifespan: a few hours)",
+        "modeOfLife": "Phagocytosis of bacteria",
+        "morphology": [
+          "Multi-lobed (2–5 lobes) nucleus; small enzyme-containing granules."
+        ],
+        "sif": [
+          "2–5 lobed polymorphic nucleus"
+        ],
+        "images": [
+          {
+            "file": "p04_s14_01.jpg",
+            "caption": "Neutrophil micrograph"
+          }
+        ]
+      },
+      {
+        "id": "p04_lymphocyte",
+        "name": "Lymphocyte",
+        "commonName": "Agranulocyte WBC",
+        "taxonomy": {
+          "Tissue": "Blood (WBC)",
+          "Group": "Agranulocyte"
+        },
+        "habitat": "Lymphoid tissue, bone marrow, blood",
+        "modeOfLife": "Adaptive immunity (B cells → plasma cells; T cells; NK cells against viruses)",
+        "morphology": [
+          "Large round dark nucleus surrounded by a thin rim of cytoplasm."
+        ],
+        "sif": [
+          "Large spherical nucleus filling most of the cell + thin ring of cytoplasm"
+        ],
+        "images": [
+          {
+            "file": "p04_s15_01.jpg",
+            "caption": "Lymphocyte micrograph"
+          }
+        ]
+      },
+      {
+        "id": "p04_monocyte",
+        "name": "Monocyte",
+        "commonName": "Agranulocyte WBC",
+        "taxonomy": {
+          "Tissue": "Blood (WBC)",
+          "Group": "Agranulocyte"
+        },
+        "habitat": "Blood (20–30 hrs) → tissues as macrophages",
+        "modeOfLife": "Phagocytosis after differentiating into macrophages",
+        "morphology": [
+          "Largest WBC with a single kidney-shaped (horseshoe) nucleus."
+        ],
+        "sif": [
+          "Single large kidney-shaped nucleus"
+        ],
+        "images": [
+          {
+            "file": "p04_s16_01.jpg",
+            "caption": "Monocyte micrograph"
+          }
+        ]
+      },
+      {
+        "id": "p04_smooth_muscle",
+        "name": "Smooth Muscle Tissue",
+        "commonName": "Non-striated Involuntary Muscle",
+        "taxonomy": {
+          "Tissue": "Muscular Tissue",
+          "Type": "Smooth"
+        },
+        "habitat": "Walls of hollow organs (e.g., stomach of rat)",
+        "modeOfLife": "Slow, involuntary contraction",
+        "morphology": [
+          "Non-striated spindle-shaped individual cells surrounded by reticular fibers and basal lamina; poorly developed sarcomeres."
+        ],
+        "sif": [
+          "No cross-striations; spindle cells with single central nucleus"
+        ],
+        "images": [
+          {
+            "file": "p04_s17_01.jpg",
+            "caption": "Smooth muscle tissue"
+          }
+        ]
+      },
+      {
+        "id": "p04_skeletal_muscle",
+        "name": "Skeletal Muscle Tissue",
+        "commonName": "Striated Voluntary Muscle",
+        "taxonomy": {
+          "Tissue": "Muscular Tissue",
+          "Type": "Skeletal"
+        },
+        "habitat": "Attached to skeleton (40% of body mass; striated muscle of rat)",
+        "modeOfLife": "Rapid, voluntary contraction (higher brain control)",
+        "morphology": [
+          "Very long unbranched multinucleated cylindrical fibers with prominent cross-striations."
+        ],
+        "sif": [
+          "Cross-striations + peripheral multiple nuclei in long parallel fibers"
+        ],
+        "images": [
+          {
+            "file": "p04_s18_01.jpg",
+            "caption": "Skeletal muscle diagram"
+          },
+          {
+            "file": "p04_s19_01.jpg",
+            "caption": "Skeletal muscle micrograph (rat)"
+          }
+        ]
+      },
+      {
+        "id": "p04_cardiac_muscle",
+        "name": "Cardiac Muscle Tissue",
+        "commonName": "Striated Involuntary Heart Muscle",
+        "taxonomy": {
+          "Tissue": "Muscular Tissue",
+          "Type": "Cardiac"
+        },
+        "habitat": "Heart of rat",
+        "modeOfLife": "Myogenic involuntary contraction (regulated by endocrine/nervous systems)",
+        "morphology": [
+          "Branched striated fibers; 40% of cytoplasm is mitochondria (vs. 10% in skeletal); connected by intercalated discs."
+        ],
+        "sif": [
+          "Intercalated discs for intercellular communication + branched fibers"
+        ],
+        "images": [
+          {
+            "file": "p04_s20_01.jpg",
+            "caption": "Cardiac muscle micrograph"
+          },
+          {
+            "file": "p04_s20_02.jpg",
+            "caption": "Cardiac muscle diagram showing intercalated discs"
+          }
+        ]
+      },
+      {
+        "id": "p04_nervous_tissue",
+        "name": "Nervous Tissue (CNS & PNS)",
+        "commonName": "Neurons & Neuroglia",
+        "taxonomy": {
+          "Tissue": "Nervous Tissue",
+          "Divisions": "CNS & PNS"
+        },
+        "habitat": "CNS (Brain & Spinal cord of rat); PNS (Nerves & ganglia of rat)",
+        "modeOfLife": "Sensory monitoring, integration, and motor response",
+        "morphology": [
+          "CNS develops from ectoderm above notochord; PNS includes 12 pairs cranial + 31 pairs spinal nerves.",
+          "Two cell types: Neurons (information processing/transfer) and Neuroglia (support/protection)."
+        ],
+        "sif": [
+          "CNS glia: astrocytes, oligodendrocytes, microglia, ependymal cells",
+          "PNS glia: Schwann cells and satellite cells"
+        ],
+        "images": [
+          {
+            "file": "p04_s22_01.jpg",
+            "caption": "Central nervous system (CNS) micrograph"
+          },
+          {
+            "file": "p04_s24_01.jpg",
+            "caption": "Peripheral nervous system (PNS) nerve micrograph"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "p05",
+    "code": "Prac 05",
+    "shortTitle": "Histology 03",
+    "title": "Histology 03: Digestive & Reproductive Systems",
+    "date": "31/05/2022",
+    "lecturer": "Department of Zoology",
+    "objectives": [
+      "Distinguish and describe tissues in the digestive system and reproductive system (rat vs. toad)."
+    ],
+    "outcomes": [
+      "Compare T.S. of testis and ovary between rat (mammal) and toad (amphibian) alongside GI tract organs."
+    ],
+    "concepts": [
+      {
+        "title": "Rat vs. Toad Testis & Ovary Comparison",
+        "bullets": [
+          "Testis: Rat has highly coiled seminiferous tubules lined by stratified germinal epithelium with ordered sperm development (spermatogonia → spermatocytes → spermatids → sperm clusters attached to Sertoli cells). Toad has cuboidal germinal epithelium, sperm bundles with NO developmental order, and NO Sertoli cells.",
+          "Ovary: Rat is a flattened oval organ encapsulated by tunica albuginea; follicles surrounded by theca; fluid-filled follicular cavity around ovum. Toad ovary is encapsulated by theca externa; follicles surrounded by theca interna; each ovum has yolky granular cytoplasm."
+        ]
+      }
+    ],
+    "specimens": [
+      {
+        "id": "p05_testis_rat",
+        "name": "T.S. of Testis of Rat",
+        "commonName": "Mammalian Male Gonad",
+        "taxonomy": {
+          "System": "Reproductive System",
+          "Organ": "Testis (Rat)"
+        },
+        "habitat": "Male reproductive system of rat",
+        "modeOfLife": "Spermatogenesis & testosterone production (Leydig cells)",
+        "morphology": [
+          "Packed with highly convoluted seminiferous tubules lined by stratified germinal epithelium.",
+          "Ordered layers: spermatogonia → spermatocytes → spermatids → spermatozoa clustered around Sertoli cells; Leydig cells in interstitial space."
+        ],
+        "sif": [
+          "Sertoli cells present supporting sperm clusters",
+          "Ordered spermatogenic stages from basement membrane to lumen"
+        ],
+        "images": [
+          {
+            "file": "p05_s22_01.jpg",
+            "caption": "T.S. of testis of rat (medium power)"
+          },
+          {
+            "file": "p05_s22_02.jpg",
+            "caption": "T.S. of testis of rat (high power)"
+          },
+          {
+            "file": "p05_s34_01.jpg",
+            "caption": "Rat testis comparison view"
+          }
+        ]
+      },
+      {
+        "id": "p05_testis_toad",
+        "name": "T.S. of Testis of Toad",
+        "commonName": "Amphibian Male Gonad",
+        "taxonomy": {
+          "System": "Reproductive System",
+          "Organ": "Testis (Toad)"
+        },
+        "habitat": "Male reproductive system of toad",
+        "modeOfLife": "Spermatogenesis",
+        "morphology": [
+          "Seminiferous tubules lined by cuboidal germinal epithelium; bundles of spermatozoa in lumen with no developmental order.",
+          "Connective tissue contains blood vessels and Leydig cells."
+        ],
+        "sif": [
+          "Sertoli cells ABSENT",
+          "Sperm arranged in bundles with no ordered developmental gradient"
+        ],
+        "images": [
+          {
+            "file": "p05_s24_01.jpg",
+            "caption": "T.S. of testis of toad (high power)"
+          },
+          {
+            "file": "p05_s34_02.jpg",
+            "caption": "Toad testis comparison view"
+          }
+        ]
+      },
+      {
+        "id": "p05_ovary_rat",
+        "name": "T.S. of Ovary of Rat",
+        "commonName": "Mammalian Female Gonad",
+        "taxonomy": {
+          "System": "Reproductive System",
+          "Organ": "Ovary (Rat)"
+        },
+        "habitat": "Female reproductive system of rat",
+        "modeOfLife": "Oogenesis & hormone secretion",
+        "morphology": [
+          "Flattened oval organ encapsulated by tunica albuginea, lined by germinal epithelium.",
+          "Numerous developing follicles in ovarian stroma surrounded by theca; fluid-filled follicular cavity."
+        ],
+        "sif": [
+          "Encapsulated by tunica albuginea",
+          "Fluid-filled follicular cavity (antrum) surrounding ovum"
+        ],
+        "images": [
+          {
+            "file": "p05_s26_01.jpg",
+            "caption": "T.S. of ovary of rat (medium power)"
+          },
+          {
+            "file": "p05_s36_01.jpg",
+            "caption": "Rat ovary comparison view"
+          }
+        ]
+      },
+      {
+        "id": "p05_ovary_toad",
+        "name": "T.S. of Ovary of Toad",
+        "commonName": "Amphibian Female Gonad",
+        "taxonomy": {
+          "System": "Reproductive System",
+          "Organ": "Ovary (Toad)"
+        },
+        "habitat": "Female reproductive system of toad",
+        "modeOfLife": "Oogenesis (yolky eggs)",
+        "morphology": [
+          "Encapsulated by theca externa and lined by germinal epithelium; follicles at various developmental stages surrounded by theca interna.",
+          "Large ovarian cavity; each ovum has a nucleolus surrounded by yolky granular cytoplasm."
+        ],
+        "sif": [
+          "Ovum filled with yolky granular cytoplasm (no fluid-filled antrum)",
+          "Ovarian cavity and follicles surrounded by theca interna"
+        ],
+        "images": [
+          {
+            "file": "p05_s28_01.jpg",
+            "caption": "T.S. of ovary of toad (high power)"
+          },
+          {
+            "file": "p05_s36_02.jpg",
+            "caption": "Toad ovary comparison view"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "p06",
+    "code": "Prac 06",
+    "shortTitle": "Chick Embryo",
+    "title": "Embryology 02: Chick Embryo Development",
+    "date": "25/11/2025",
+    "lecturer": "Department of Zoology",
+    "objectives": [
+      "Study the structure of an avian egg and embryonic development of the chick at 24h, 36h, 48h, and 72h incubation."
+    ],
+    "outcomes": [
+      "Compare somite counts, embryo shape, brain, eyes, heart, circulation, visceral pouches, limbs, tail, and extra-embryonic membranes across 24h–72h."
+    ],
+    "concepts": [
+      {
+        "title": "Avian Egg Structure & 21-Day Incubation Timeline",
+        "bullets": [
+          "Avian egg: Oval (3 cm wide × 5 cm long); shell is 95% CaCO3, porous for gas exchange (soft when freshly laid, soon hard/brittle); yolk concentrated at one pole; fertilization in uppermost oviduct.",
+          "Day 1: 16h resemblance to chick embryo; 18h alimentary tract; 20h vertebral column; 21h nervous system; 22h head; 24h eye.",
+          "Day 2–3: 25h heart begins; 35h ear; 42h heart beats; 60h nose; 62h legs; 63h wings.",
+          "Days 4–21: Day 4 tongue; Day 5 sex differentiation; Day 6 beak; Day 8 feathers; Day 10 beak hardens; Day 13 scales/claws; Day 17 beak turns to air cell; Day 19–20 yolk sac enters body cavity; Day 21 hatching."
+        ]
+      }
+    ],
+    "specimens": [
+      {
+        "id": "p06_24h",
+        "name": "24-Hour Incubated Chick Embryo (W.M.)",
+        "commonName": "7–8 Somite Pairs",
+        "taxonomy": {
+          "Practical": "Embryology 02",
+          "Stage": "24 Hours"
+        },
+        "habitat": "Incubated avian egg",
+        "modeOfLife": "Early neurulation & somitogenesis",
+        "morphology": [
+          "7–8 pairs of somites; embryo is erect; primitive streak is clear.",
+          "Two distinct regions: area opaca (dark outer) and area pellucida (light inner).",
+          "Head fold and primitive nervous system present; notochord forms a rod from anterior region to primitive streak."
+        ],
+        "sif": [
+          "7–8 pairs of somites + erect embryo",
+          "Clear primitive streak, Hensen's node, area opaca & area pellucida"
+        ],
+        "images": [
+          {
+            "file": "p06_24h_photo.jpg",
+            "caption": "24h chick embryo whole mount"
+          },
+          {
+            "file": "p06_24h_diagram.jpg",
+            "caption": "24h chick embryo labelled diagram"
+          },
+          {
+            "file": "p06_24h_comments.jpg",
+            "caption": "24h chick embryo lab notes"
+          },
+          {
+            "file": "p06_notes_1.jpg",
+            "caption": "Egg structure & Day 1 notes"
+          }
+        ]
+      },
+      {
+        "id": "p06_36h",
+        "name": "36-Hour Incubated Chick Embryo (W.M. & T.S.)",
+        "commonName": "12–17 Somite Pairs",
+        "taxonomy": {
+          "Practical": "Embryology 02",
+          "Stage": "36 Hours"
+        },
+        "habitat": "Incubated avian egg",
+        "modeOfLife": "Brain & heart differentiation",
+        "morphology": [
+          "12–17 pairs of somites; embryo slightly enlarged; primitive streak reduced (visible at tail end).",
+          "Brain differentiated into forebrain (prosencephalon), midbrain (mesencephalon), and hindbrain (rhombencephalon).",
+          "Heart well developed and heartbeat begun; optic vesicles appear as paired outgrowths; pair of vitelline veins/arteries.",
+          "T.S. heart region: hindbrain, pharynx, notochord, amniotic fold, paired dorsal aortae, anterior cardinal veins, heart below pharynx."
+        ],
+        "sif": [
+          "12–17 somite pairs; 3-part brain; optic vesicles; beating tubular heart",
+          "Slight cranial torsion beginning"
+        ],
+        "images": [
+          {
+            "file": "p06_36h_photo.jpg",
+            "caption": "36h chick embryo whole mount"
+          },
+          {
+            "file": "p06_36h_diagram.jpg",
+            "caption": "36h chick embryo labelled diagram"
+          },
+          {
+            "file": "p06_36h_comments.jpg",
+            "caption": "36h chick embryo lab notes"
+          },
+          {
+            "file": "p06_notes_2.jpg",
+            "caption": "Day 2–21 & 24h notes"
+          }
+        ]
+      },
+      {
+        "id": "p06_48h",
+        "name": "48-Hour Incubated Chick Embryo (W.M. & T.S.)",
+        "commonName": "25–27 Somite Pairs",
+        "taxonomy": {
+          "Practical": "Embryology 02",
+          "Stage": "48 Hours"
+        },
+        "habitat": "Incubated avian egg",
+        "modeOfLife": "Active circulation & torsion/flexure",
+        "morphology": [
+          "25–27 pairs of somites; embryo elongated with cranial/cervical flexure and torsion.",
+          "Heart differentiated into auricle (atrium) and ventricle; active blood circulation.",
+          "Brain divided into regions; 3 visceral pouches; well-developed eyes with optic cup and lens; vitelline artery and vein.",
+          "T.S. heart region: notochord between neural tube and dorsal aorta; ductus Cuvieri, amnion, chorion, secondary amniotic folds."
+        ],
+        "sif": [
+          "25–27 somite pairs; heart divided into auricle & ventricle",
+          "3 visceral pouches + optic cup with lens + auditory vesicle"
+        ],
+        "images": [
+          {
+            "file": "p06_48h_photo.jpg",
+            "caption": "48h chick embryo whole mount"
+          },
+          {
+            "file": "p06_48h_diagram.jpg",
+            "caption": "48h chick embryo labelled diagram"
+          },
+          {
+            "file": "p06_48h_comments.jpg",
+            "caption": "48h chick embryo lab notes"
+          },
+          {
+            "file": "p06_notes_3.jpg",
+            "caption": "36h & 48h T.S. and W.M. notes"
+          }
+        ]
+      },
+      {
+        "id": "p06_72h",
+        "name": "72-Hour Incubated Chick Embryo (W.M.)",
+        "commonName": "28–35 Somite Pairs (Limb Buds)",
+        "taxonomy": {
+          "Practical": "Embryology 02",
+          "Stage": "72 Hours"
+        },
+        "habitat": "Incubated avian egg",
+        "modeOfLife": "Organogenesis & limb bud formation",
+        "morphology": [
+          "35+ somites; pronounced torsion and flexure (C-shaped).",
+          "5-region brain (telencephalon, diencephalon, mesencephalon, metencephalon, myelencephalon); olfactory pit, eye lens, auditory vesicle.",
+          "4 visceral pouches & arches; forelimb (wing) bud and hindlimb bud; tail bud; allantoic vesicle & stalk; amnion covering embryo."
+        ],
+        "sif": [
+          "Forelimb and hindlimb buds clearly visible",
+          "4 visceral pouches, allantoic vesicle, and 5-part brain"
+        ],
+        "images": [
+          {
+            "file": "p06_72h_photo.jpg",
+            "caption": "72h chick embryo whole mount"
+          },
+          {
+            "file": "p06_72h_diagram.jpg",
+            "caption": "72h chick embryo labelled diagram"
+          },
+          {
+            "file": "p06_extra_photo1.jpg",
+            "caption": "Chick embryo lab view 1"
+          },
+          {
+            "file": "p06_extra_photo2.jpg",
+            "caption": "Chick embryo lab view 2"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "p07",
     "code": "Prac 07",
     "shortTitle": "Protozoa",
