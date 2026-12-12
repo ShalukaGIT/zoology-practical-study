@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0F766E" />
+  <title>ZOO1121 Pocket Lab — Zoology Practicals</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Top Header -->
+    <header class="top-bar">
+      <div class="top-bar-row">
+        <div>
+          <h1 class="app-title">ZOO1121 Pocket Lab</h1>
+          <p class="app-subtitle">General Zoology Practical I</p>
+        </div>
+        <div class="top-actions">
+          <span id="masteryPill" class="mastery-pill">0 / 0</span>
+          <button id="searchToggleBtn" class="icon-btn" aria-label="Toggle search" title="Search">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Collapsible Search -->
+      <div id="searchWrap" class="search-wrap hidden">
+        <input id="searchInput" type="search" placeholder="Search genus, phylum, feature, habitat..." autocomplete="off" />
+        <button id="clearSearchBtn" class="clear-btn hidden" aria-label="Clear search">&times;</button>
+      </div>
+
+      <!-- Practical Filter Chips -->
+      <div id="pracChips" class="chips-scroll" role="tablist" aria-label="Filter by practical"></div>
+    </header>
+
+    <!-- Main Scrollable Content -->
+    <main class="main-content">
+      <!-- TAB 1: STUDY -->
+      <section id="tabStudy" class="tab-panel active">
+        <div id="studyOutcomes" class="outcomes-stack"></div>
+        <div id="studyList" class="specimen-list"></div>
+      </section>
+
+      <!-- TAB 2: FLASHCARDS -->
+      <section id="tabFlashcards" class="tab-panel">
+        <div class="fc-toolbar">
+          <label class="toggle-chip">
+            <input type="checkbox" id="fcHideName" checked />
+            <span>Hide name (Spotter)</span>
+          </label>
+          <label class="toggle-chip">
+            <input type="checkbox" id="fcUnmasteredOnly" />
+            <span>Need practice only</span>
+          </label>
+          <span id="fcCounter" class="fc-counter">0 / 0</span>
+        </div>
+
+        <div id="fcStage" class="fc-stage"></div>
+
+        <div class="fc-controls">
+          <button id="fcPrevBtn" class="btn btn-ghost">Prev</button>
+          <button id="fcPracticeBtn" class="btn btn-warn">Practice</button>
+          <button id="fcGotItBtn" class="btn btn-teal">Got It</button>
+          <button id="fcNextBtn" class="btn btn-ghost">Next</button>
+        </div>
+      </section>
+
+      <!-- TAB 3: SPOT QUIZ -->
+      <section id="tabQuiz" class="tab-panel">
+        <div id="quizContainer" class="quiz-container"></div>
+      </section>
+    </main>
+
+    <!-- Bottom 3-Tab Navigation -->
+    <nav class="bottom-nav" aria-label="Primary navigation">
+      <button class="nav-btn active" data-tab="study">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+        <span>Study</span>
+      </button>
+      <button class="nav-btn" data-tab="flashcards">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="16" height="14" rx="2"/><path d="M6 2h14a2 2 0 0 1 2 2v12"/></svg>
+        <span>Flashcards</span>
+      </button>
+      <button class="nav-btn" data-tab="quiz">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
+        <span>Spot Quiz</span>
+      </button>
+    </nav>
+  </div>
+
+  <!-- Tap-to-Zoom Lightbox -->
+  <div id="lightbox" class="lightbox hidden" role="dialog" aria-modal="true" aria-label="Image viewer">
+    <div class="lb-top">
+      <span id="lbCounter" class="lb-counter"></span>
+      <div class="lb-actions">
+        <button id="lbZoomBtn" class="lb-btn">2&times; Zoom</button>
+        <button id="lbCloseBtn" class="lb-btn" aria-label="Close">&times;</button>
+      </div>
+    </div>
+    <div id="lbStage" class="lb-stage">
+      <img id="lbImg" src="" alt="" />
+    </div>
+    <div class="lb-bottom">
+      <button id="lbPrevBtn" class="lb-nav" aria-label="Previous image">&lsaquo;</button>
+      <p id="lbCaption" class="lb-caption"></p>
+      <button id="lbNextBtn" class="lb-nav" aria-label="Next image">&rsaquo;</button>
+    </div>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
