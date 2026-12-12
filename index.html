@@ -9,10 +9,10 @@
 </head>
 <body>
   <div class="app-shell">
-    <!-- Thin Note Position Bar -->
+    <!-- Sticky Thin Scroll & Practical Bar -->
     <div class="progress-wrap">
       <div class="progress-meta">
-        <span id="notePosLabel">Note 1 of 1</span>
+        <span id="notePosLabel">1 item</span>
         <button id="notesToggleBtn" class="notes-pill-btn" type="button">Outcomes &amp; Key Notes</button>
       </div>
       <div class="progress-track">
@@ -23,20 +23,9 @@
     <!-- Collapsible Outcomes & Key Concepts Drawer -->
     <div id="outcomesDrawer" class="outcomes-drawer hidden"></div>
 
-    <!-- Focused Single-Specimen Reader -->
+    <!-- Continuous Scrollable Practical Feed -->
     <main class="reader-main">
-      <div id="specimenCard" class="specimen-card"></div>
-
-      <!-- Round Specimen Prev / Next Buttons -->
-      <div class="specimen-nav-row">
-        <button id="prevSpecBtn" class="round-nav-btn" aria-label="Previous specimen" type="button">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
-        </button>
-        <span id="specMiniCounter" class="spec-mini-counter">1 / 1</span>
-        <button id="nextSpecBtn" class="round-nav-btn" aria-label="Next specimen" type="button">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
-        </button>
-      </div>
+      <div id="specimenFeed" class="specimen-feed"></div>
     </main>
 
     <!-- Bottom Floating Practical Switcher Pill -->
